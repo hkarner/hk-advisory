@@ -1,4 +1,3 @@
-import Link from 'next/link'
 
 export const metadata = {
   title: 'Contact & Booking — HK Advisory',
@@ -37,9 +36,9 @@ export default function Book() {
       <section className="bg-[#F2EFE7] py-20 px-6">
         <div className="max-w-2xl mx-auto text-center">
           <p className="text-[#243c35]/70 text-lg mb-10">
-            Whether you're booking a 1-hour session, requesting a scope meeting for a larger
+            Whether you&apos;re booking a 1-hour session, requesting a scope meeting for a larger
             engagement, inquiring about a workshop, or just have a question — use the form below.
-            I'll follow up within 24 hours.
+            I&apos;ll follow up within 24 hours.
           </p>
           <a
             href="https://colossal-pantry-049.notion.site/4713f1fafbde47df9d8ae30a4b166ac8"

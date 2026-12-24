@@ -104,7 +104,7 @@ export default function Services() {
             1-Hour Sessions — $125 flat
           </h2>
           <p className="text-[#243c35]/70 mb-10">
-            No ongoing commitment. Book one, see if it's useful.
+            No ongoing commitment. Book one, see if it&apos;s useful.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
             {sessions.map((s) => (
@@ -136,15 +136,15 @@ export default function Services() {
           </h2>
           <p className="text-[#243c35]/70 mb-10 max-w-2xl">
             For teams, complex builds, or ongoing work. Starts with a free 1-hour scope meeting. Not
-            sure what you need or how long it will take? That's normal — we'll map it out together
-            first. You'll receive a written scope of work and pricing before any commitment.
+            sure what you need or how long it will take? That&apos;s normal — we&apos;ll map it out together
+            first. You&apos;ll receive a written scope of work and pricing before any commitment.
           </p>
           <div className="overflow-x-auto rounded-xl shadow-sm">
             <table className="w-full bg-[#F2EFE7] text-left">
               <thead>
                 <tr className="bg-[#243c35] text-white">
                   <th className="px-6 py-4 font-semibold">Package</th>
-                  <th className="px-6 py-4 font-semibold">What's Included</th>
+                  <th className="px-6 py-4 font-semibold">What&apos;s Included</th>
                   <th className="px-6 py-4 font-semibold">Starting Price</th>
                 </tr>
               </thead>

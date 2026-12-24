@@ -1,3 +1,14 @@
 node_modules/
 .next/
 .env*.local
+
+# Local macOS metadata and deployment artifacts
+.DS_Store
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Static export and TypeScript build cache
+out/
+*.tsbuildinfo

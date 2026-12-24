@@ -46,7 +46,7 @@ export default function About() {
             <h1 className="text-3xl md:text-4xl font-bold text-[#243c35] mb-6">About Heather</h1>
             <div className="space-y-4 text-[#243c35]/80 leading-relaxed">
               <p>
-                I'm a PhD scientist and AI workflow consultant. I built HK Advisory because I kept
+                I&apos;m a PhD scientist and AI workflow consultant. I built HK Advisory because I kept
                 watching smart, rigorous people struggle with AI tools. The tools were capable, but
                 no one helped them set up a system that knew their work.
               </p>
@@ -58,14 +58,14 @@ export default function About() {
                 can actually use it.
               </p>
               <p>
-                I apply the same standards to AI. I don't sell hype or demos. I build context
+                I apply the same standards to AI. I don&apos;t sell hype or demos. I build context
                 systems, Notion workspaces, and agent workflows that work the way you work. I
                 train you to use and maintain them independently.
               </p>
               <p>I was part of the winning team at the /build-with-AI Buildathon during SF Tech Week in October 2026. Our project, ORBIT, is an AI founder networking agent. I contributed product definition, demo scope coordination, and the final presentation.</p>
               <p>
                 I am also a first-generation college student and Latina scientist. I care about
-                making rigorous AI tools and workflows accessible to researchers who don't have
+                making rigorous AI tools and workflows accessible to researchers who don&apos;t have
                 institutional support or technical teams behind them.
               </p>
             </div>
