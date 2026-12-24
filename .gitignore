@@ -8,3 +8,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# Static export and TypeScript build cache
+out/
+*.tsbuildinfo
