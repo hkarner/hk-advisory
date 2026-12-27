@@ -1,6 +1,10 @@
 # HK Advisory
 
-Source code for the HK Advisory website. Built with Next.js, React, TypeScript, and Tailwind CSS.
+Source code for the HK Advisory website, a professional scientific consulting and communication site. Built with Next.js, React, TypeScript, and Tailwind CSS.
+
+**[Visit the website](https://hk-advisory-vert.vercel.app/)**
+
+The site demonstrates responsive web design, reusable components, and a static deployment workflow. The repository contains website source, not client research data.
 
 ## Local development
 
